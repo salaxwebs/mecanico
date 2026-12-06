@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+<defs>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r="1" fill="#262B33"/></pattern>
+</defs>
+<rect width="480" height="300" fill="#14161A"/>
+<rect width="480" height="300" fill="url(#dots)" opacity="0.7"/>
+<rect x="0" y="0" width="480" height="4" fill="#FF6A13"/>
+<g transform="translate(240 138)" fill="none" stroke="#FF6A13" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><rect x="-56" y="-18" width="92" height="52" rx="6"/><path d="M36 6h16v-30h-14M-56 34v-52h24M-30-18v-18h30v18"/><circle cx="-8" cy="8" r="12"/></g>
+<text x="24" y="272" fill="#AAB2BD" font-family="monospace" font-size="15" letter-spacing="3">MOTOR</text>
+</svg>

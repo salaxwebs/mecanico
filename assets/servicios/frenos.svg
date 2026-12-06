@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+<defs>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r="1" fill="#262B33"/></pattern>
+</defs>
+<rect width="480" height="300" fill="#14161A"/>
+<rect width="480" height="300" fill="url(#dots)" opacity="0.7"/>
+<rect x="0" y="0" width="480" height="4" fill="#FF6A13"/>
+<g transform="translate(240 138)" fill="none" stroke="#FF6A13" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><circle r="46"/><circle r="16"/><path d="M0-46v-14M0 46v14M-46 0h-14M46 0h14"/><path d="M28-34a44 44 0 0 1 0 68"/></g>
+<text x="24" y="272" fill="#AAB2BD" font-family="monospace" font-size="15" letter-spacing="3">BRAKE</text>
+</svg>
